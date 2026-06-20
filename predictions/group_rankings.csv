@@ -1,0 +1,190 @@
+team,group,rank,probability
+Algeria,J,1,0.12
+Algeria,J,2,0.47
+Algeria,J,3,0.27
+Algeria,J,4,0.14
+Argentina,J,1,0.79
+Argentina,J,2,0.14
+Argentina,J,3,0.06
+Argentina,J,4,0.01
+Australia,D,1,0.47
+Australia,D,2,0.27
+Australia,D,3,0.2
+Australia,D,4,0.06
+Austria,J,1,0.05
+Austria,J,2,0.28
+Austria,J,3,0.36
+Austria,J,4,0.31
+Belgium,G,1,0.24
+Belgium,G,2,0.31
+Belgium,G,3,0.29
+Belgium,G,4,0.16
+Bosnia and Herzegovina,B,1,0.06
+Bosnia and Herzegovina,B,2,0.18
+Bosnia and Herzegovina,B,3,0.38
+Bosnia and Herzegovina,B,4,0.38
+Brazil,C,1,0.74
+Brazil,C,2,0.22
+Brazil,C,3,0.04
+Canada,B,1,0.43
+Canada,B,2,0.26
+Canada,B,3,0.2
+Canada,B,4,0.11
+Cape Verde,H,1,0.04
+Cape Verde,H,2,0.06
+Cape Verde,H,3,0.32
+Cape Verde,H,4,0.58
+Colombia,K,1,0.2
+Colombia,K,2,0.38
+Colombia,K,3,0.23
+Colombia,K,4,0.19
+Croatia,L,1,0.23
+Croatia,L,2,0.52
+Croatia,L,3,0.21
+Croatia,L,4,0.04
+Curaçao,E,1,0.02
+Curaçao,E,2,0.02
+Curaçao,E,3,0.15
+Curaçao,E,4,0.81
+Czech Republic,A,1,0.17
+Czech Republic,A,2,0.24
+Czech Republic,A,3,0.42
+Czech Republic,A,4,0.17
+DR Congo,K,1,0.04
+DR Congo,K,2,0.09
+DR Congo,K,3,0.23
+DR Congo,K,4,0.64
+Ecuador,E,1,0.14
+Ecuador,E,2,0.24
+Ecuador,E,3,0.47
+Ecuador,E,4,0.15
+Egypt,G,1,0.24
+Egypt,G,2,0.28
+Egypt,G,3,0.41
+Egypt,G,4,0.07
+England,L,1,0.71
+England,L,2,0.23
+England,L,3,0.06
+France,I,1,0.49
+France,I,2,0.26
+France,I,3,0.22
+France,I,4,0.03
+Germany,E,1,0.71
+Germany,E,2,0.2
+Germany,E,3,0.08
+Germany,E,4,0.01
+Ghana,L,1,0.02
+Ghana,L,2,0.14
+Ghana,L,3,0.42
+Ghana,L,4,0.42
+Haiti,C,1,0.01
+Haiti,C,2,0.06
+Haiti,C,3,0.24
+Haiti,C,4,0.69
+Iran,G,1,0.49
+Iran,G,2,0.3
+Iran,G,3,0.16
+Iran,G,4,0.05
+Iraq,I,1,0.15
+Iraq,I,2,0.34
+Iraq,I,3,0.29
+Iraq,I,4,0.22
+Ivory Coast,E,1,0.13
+Ivory Coast,E,2,0.54
+Ivory Coast,E,3,0.3
+Ivory Coast,E,4,0.03
+Japan,F,1,0.41
+Japan,F,2,0.31
+Japan,F,3,0.17
+Japan,F,4,0.11
+Jordan,J,1,0.04
+Jordan,J,2,0.11
+Jordan,J,3,0.31
+Jordan,J,4,0.54
+Mexico,A,1,0.51
+Mexico,A,2,0.27
+Mexico,A,3,0.15
+Mexico,A,4,0.07
+Morocco,C,1,0.2
+Morocco,C,2,0.46
+Morocco,C,3,0.28
+Morocco,C,4,0.06
+Netherlands,F,1,0.4
+Netherlands,F,2,0.37
+Netherlands,F,3,0.16
+Netherlands,F,4,0.07
+New Zealand,G,1,0.03
+New Zealand,G,2,0.11
+New Zealand,G,3,0.14
+New Zealand,G,4,0.72
+Norway,I,1,0.11
+Norway,I,2,0.08
+Norway,I,3,0.23
+Norway,I,4,0.58
+Panama,L,1,0.04
+Panama,L,2,0.11
+Panama,L,3,0.31
+Panama,L,4,0.54
+Paraguay,D,1,0.09
+Paraguay,D,2,0.2
+Paraguay,D,3,0.26
+Paraguay,D,4,0.45
+Portugal,K,1,0.61
+Portugal,K,2,0.25
+Portugal,K,3,0.11
+Portugal,K,4,0.03
+Qatar,B,1,0.11
+Qatar,B,2,0.25
+Qatar,B,3,0.24
+Qatar,B,4,0.4
+Saudi Arabia,H,1,0.02
+Saudi Arabia,H,2,0.22
+Saudi Arabia,H,3,0.41
+Saudi Arabia,H,4,0.35
+Scotland,C,1,0.05
+Scotland,C,2,0.26
+Scotland,C,3,0.44
+Scotland,C,4,0.25
+Senegal,I,1,0.25
+Senegal,I,2,0.32
+Senegal,I,3,0.26
+Senegal,I,4,0.17
+South Africa,A,1,0.05
+South Africa,A,2,0.12
+South Africa,A,3,0.19
+South Africa,A,4,0.64
+South Korea,A,1,0.27
+South Korea,A,2,0.37
+South Korea,A,3,0.24
+South Korea,A,4,0.12
+Spain,H,1,0.8
+Spain,H,2,0.15
+Spain,H,3,0.05
+Sweden,F,1,0.13
+Sweden,F,2,0.17
+Sweden,F,3,0.42
+Sweden,F,4,0.28
+Switzerland,B,1,0.4
+Switzerland,B,2,0.31
+Switzerland,B,3,0.18
+Switzerland,B,4,0.11
+Tunisia,F,1,0.06
+Tunisia,F,2,0.15
+Tunisia,F,3,0.25
+Tunisia,F,4,0.54
+Turkey,D,1,0.2
+Turkey,D,2,0.31
+Turkey,D,3,0.26
+Turkey,D,4,0.23
+United States,D,1,0.24
+United States,D,2,0.22
+United States,D,3,0.28
+United States,D,4,0.26
+Uruguay,H,1,0.14
+Uruguay,H,2,0.57
+Uruguay,H,3,0.22
+Uruguay,H,4,0.07
+Uzbekistan,K,1,0.15
+Uzbekistan,K,2,0.28
+Uzbekistan,K,3,0.43
+Uzbekistan,K,4,0.14

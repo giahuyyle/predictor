@@ -1,0 +1,17 @@
+[project]
+name = "worldcup-predictor"
+version = "0.1.0"
+description = "Elo and Poisson based 2026 World Cup predictor."
+requires-python = ">=3.10"
+dependencies = [
+  "matplotlib",
+  "numpy",
+  "pandas",
+]
+
+[project.scripts]
+sports-predictor = "sports_predictor.cli:main"
+worldcup-predictor = "worldcup_predictor.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["sports_predictor*", "worldcup_predictor*"]
